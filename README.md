@@ -13,6 +13,8 @@ Open `index.html` in a browser. No installation, server, or API key is required.
 3. Run the simulation. Select a timeline block to see its exact start and end times.
 4. Read the comparison to see which policy has the lowest average waiting time for that workload.
 
+Try the built-in example first.
+
 ## What it models
 
 | Policy | How it picks the next process |
